@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FairEats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand">FairEats</a>
+      <nav class="nav-links">
+        <a href="#how-it-works">How It Works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <section class="hero">
+  <div class="container hero-grid">
+
+    <!-- LEFT SIDE -->
+    <div class="hero-copy">
+      <p class="eyebrow">SMARTER TAKEOUT DECISIONS</p>
+
+      <h1>Compare nearby takeout options in seconds.</h1>
+
+      <p class="hero-text">
+        Search a meal or paste a grocery list. FairEats compares nearby options
+        by estimated total price, distance, delivery time, and convenience.
+      </p>
+
+      <!-- SEARCH -->
+      <form class="search-wrap" id="searchForm">
+        <div class="search-bar">
+          <input
+            id="foodSearch"
+            type="text"
+            placeholder="Search tacos, burgers, pizza, wings, or a grocery list..."
+          />
+          <button type="submit" class="btn btn-primary">Compare Options</button>
+        </div>
+
+        <!-- CHIPS -->
+        <div class="example-chips">
+          <button type="button" class="chip" data-value="Meat Lovers Pizza">Meat Lovers Pizza</button>
+          <button type="button" class="chip" data-value="Tacos">Tacos</button>
+          <button type="button" class="chip" data-value="Wings">Wings</button>
+          <button type="button" class="chip" data-value="Burgers">Burgers</button>
+          <button type="button" class="chip" data-value="Grocery List">Grocery List</button>
+        </div>
+
+        <p class="helper-text">
+          Try searching for dinner, lunch, takeout, or a full grocery list.
+        </p>
+
+        <div class="hero-actions">
+          <button type="submit" class="btn btn-primary btn-mobile">Compare Options</button>
+          <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="hero-card">
+      <p class="card-label">Example Search</p>
+      <h2 id="exampleQuery">“Meat Lovers Pizza”</h2>
+
+      <!-- CARD 1 -->
+      <div class="result-card">
+        <div class="result-top">
+          <div>
+            <p class="result-badge">Best Overall</p>
+            <h3>Domino’s</h3>
+          </div>
+          <span class="time-pill">20 min</span>
+        </div>
+        <p class="result-meta">$12.99 total • 20 min • 1.2 mi</p>
+        <p class="result-note">Best mix of price and speed</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="result-card">
+        <div class="result-top">
+          <div>
+            <p class="result-badge">Fastest</p>
+            <h3>Pizza Hut</h3>
+          </div>
+          <span class="time-pill">15 min</span>
+        </div>
+        <p class="result-meta">$15.99 total • 15 min • 0.8 mi</p>
+        <p class="result-note">Quickest nearby option</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="result-card">
+        <div class="result-top">
+          <div>
+            <p class="result-badge">Lowest Price</p>
+            <h3>Little Caesars</h3>
+          </div>
+          <span class="time-pill">18 min</span>
+        </div>
+        <p class="result-meta">$10.49 total • 18 min • 2.4 mi</p>
+        <p class="result-note">Cheapest total cost</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section id="how-it-works" class="how-it-works">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">HOW IT WORKS</p>
+          <h2>Quick, simple, and actually useful.</h2>
+          <p>
+            FairEats helps people decide where to order by comparing nearby options
+            in a format that is fast to scan.
+          </p>
+        </div>
+
+        <div class="steps">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Search what you want</h3>
+            <p>Type a meal, craving, or even a grocery list.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Compare nearby options</h3>
+            <p>See the best overall, fastest, and lowest price options side by side.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Choose what fits best</h3>
+            <p>Pick based on price, speed, distance, or convenience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
